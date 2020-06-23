@@ -7,6 +7,9 @@ domains = api.domains_getList()
 for d in domains:
     pass
     #print(d)
+
+api.domains_getList()
+iter(api.domains_getList())
 ```
 
 PyNamecheap is a Namecheap API client in Python.
