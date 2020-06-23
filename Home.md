@@ -1,6 +1,14 @@
 Namecheap API for Python
 ===========
 
+```
+# List domains
+domains = api.domains_getList()
+for d in domains:
+    pass
+    #print(d)
+```
+
 PyNamecheap is a Namecheap API client in Python.
 API itself is documented at <https://www.namecheap.com/support/api/intro/>
 
