@@ -2,6 +2,7 @@ Namecheap API for Python
 ===========
 
 https://github.com/gamesharkmike/PyNamecheap/blob/master/namecheap_tests.py
+https://github.com/gamesharkmike/PyNamecheap/blob/master/namecheap.py#L441
 
 ```
 # List domains
