@@ -1,3 +1,5 @@
+[[Name Cheap API Key Boiler Plate Code]]
+
 Namecheap API for Python
 ===========
 
