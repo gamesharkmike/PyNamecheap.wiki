@@ -1,6 +1,6 @@
 [[home]]
 
-```
+```python
 # Set API key for sandbox or production
 prod_key = "my_production_env_api_Key"
 sand_key = "my_sandbox_env_api_Key"
