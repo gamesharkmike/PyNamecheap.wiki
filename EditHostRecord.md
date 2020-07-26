@@ -1,6 +1,5 @@
 [[home]]
-```
-
+```python
 change = ["change","chg","m","mod","modify"]
 change.extend([ "CHANGE", 'MOD'  ])
 if cmd in change:
@@ -30,6 +29,4 @@ if cmd in change:
             "Address": new_alias,
             }
         api.domains_dns_addHost(domain, new_record)
-
-
 ```
