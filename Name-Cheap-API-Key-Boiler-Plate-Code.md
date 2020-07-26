@@ -1,3 +1,5 @@
+[[home]]
+
 ```
 # Set API key for sandbox or production
 prod_key = "my_production_env_api_Key"
