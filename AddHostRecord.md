@@ -1,5 +1,5 @@
 [[home]]
-```
+```python
 def AddHostRecord():
     record_name = input("Record Name?> ")
     #record_name = record_name.rstrip(domain)
