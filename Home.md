@@ -57,10 +57,10 @@ You'll get to your credentials page. From here you need to take note of your api
 ### How to access the API from Python
 
 Copy namecheap.py to your project. In Python you can access the API as follows:
-
+```python
     from namecheap import Api
     api = Api(username, api_key, username, ip_address, sandbox = True)
-
+```
 The fields are the ones which appear in the credentials screen above. The username appears twice, because you might be acting on behalf of someone else.
 
 ### Registering a domain name using the API
