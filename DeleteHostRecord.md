@@ -1,5 +1,5 @@
 [[home]]
-```
+```python
 rm = [ 'remove', 'r', "rm","delete", "erase", "del"  ]
 rm.extend([ 'd', "D", 'kill', 'nuke'  ])
 if cmd in rm:
