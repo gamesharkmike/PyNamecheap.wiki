@@ -1,4 +1,5 @@
 [[Name Cheap API Key Boiler Plate Code]]
+[[SortDomainsByExpiry]]
 
 Namecheap API for Python
 ===========
