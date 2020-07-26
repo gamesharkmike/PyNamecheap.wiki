@@ -8,7 +8,7 @@ Namecheap API for Python
 https://github.com/gamesharkmike/PyNamecheap/blob/master/namecheap_tests.py
 https://github.com/gamesharkmike/PyNamecheap/blob/master/namecheap.py#L441
 
-```
+```python
 # List domains
 domains = api.domains_getList()
 for d in domains:
