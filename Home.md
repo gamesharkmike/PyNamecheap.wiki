@@ -1,5 +1,5 @@
 [[Name Cheap API Key Boiler Plate Code]]`    `[[SortDomainsByExpiry]]`    `[[AddHostRecord]]`    `
-[[EditHostRecord]]`    `
+[[EditHostRecord]]`    `[[EditHostRecord]]`    `
 
 
 Namecheap API for Python
