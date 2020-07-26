@@ -1,6 +1,5 @@
 [[home]]
-```
-
+```python
 def SortDomainsByExpiry():
     dict_object = {}
     list_object = []
@@ -13,8 +12,4 @@ def SortDomainsByExpiry():
         list_object.append(obj["Name"])
     for x in sorted(list_object, key=dict_object.__getitem__):
         print("{:45s}:  {:1s}".format(x,dict_object[x]))
-
-
-
-
 ```
