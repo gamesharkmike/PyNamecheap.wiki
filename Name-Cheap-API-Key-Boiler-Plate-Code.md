@@ -8,11 +8,12 @@ api_key = prod_key# Comment out for sandbox,leave4prod
 ip = "my_ip_address"
 
 # Set API object
+username = "gamesharkmike"
 from namecheap import Api
 if api_key == prod_key:
-    api = Api("gamesharkmike", api_key, "gamesharkmike", ip, sandbox = False)
+    api = Api(username, api_key, username, ip, sandbox = False)
 elif api_key == sand_key:
-    api = Api("gamesharkmike", api_key, "gamesharkmike", ip, sandbox = True)
+    api = Api(username, api_key, username, ip, sandbox = True)
 
 if api_key == sand_key:
     domain = "example.com"
