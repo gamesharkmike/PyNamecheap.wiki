@@ -14,6 +14,7 @@ if cmd in rm:
 # [[ListHostRecords]]
 ```
 ToDo: Sort these results
+Use {} string formatter
 ```
 
 ```python
