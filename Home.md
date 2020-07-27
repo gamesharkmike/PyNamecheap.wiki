@@ -48,11 +48,11 @@ After you have an account, go to "Profile".
 
 From there, select the "Profile" menu again, then "Tools". Scroll to the bottom of the page to the "Business & Dev Tools" and select "Manage" on the "Namecheap API Access" section.
 
-![API menu](img/apimenu.png "API menu")
+![API menu](https://raw.githubusercontent.com/Bemmu/PyNamecheap/master/img/apimenu.png "API menu")
 
 You'll get to your credentials page. From here you need to take note of your api key, username and add your IP to the whitelist of IP addresses that are allowed to access the account. You can check your public IP by searching "what is my ip" on Google and add it here. It might take some time before it actually starts working, so don't panic if API access doesn't work at first.
 
-![Credentials](img/credentials.png "Credentials")
+![Credentials](https://raw.githubusercontent.com/Bemmu/PyNamecheap/master/img/credentials.png "Credentials")
 
 ### How to access the API from Python
 
