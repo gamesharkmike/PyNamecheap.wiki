@@ -44,7 +44,7 @@ The API has two environments, production and sandbox. Since this API will spend 
 
 After you have an account, go to "Profile".
 
-![Profile](img/profile.png "Profile")
+![Profile](https://raw.githubusercontent.com/Bemmu/PyNamecheap/master/img/profile.png "Profile")
 
 From there, select the "Profile" menu again, then "Tools". Scroll to the bottom of the page to the "Business & Dev Tools" and select "Manage" on the "Namecheap API Access" section.
 
