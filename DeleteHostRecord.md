@@ -10,3 +10,16 @@ if cmd in rm:
         if record['Name'] == record_name:
             api.domains_dns_delHost(domain, record)
 ```
+
+# [[ListHostRecords]]
+```
+ToDo: Sort these results
+```
+
+```python
+hosts = api.domains_dns_getHosts(domain)
+LIST = []
+for host in hosts:
+    LIST.append("{} ({})".format(host['Name'], host["Address"]) )
+print(" ,".join(LIST))
+```
