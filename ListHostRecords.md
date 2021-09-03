@@ -1,5 +1,7 @@
 [[home]]
 
+* https://www.namecheap.com/support/api/methods/domains-dns/get-hosts
+
 ```
 ToDo: Sort these results
 Use {} string formatter
