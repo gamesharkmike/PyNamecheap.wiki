@@ -1,4 +1,7 @@
 [[home]]
+
+* https://www.namecheap.com/support/api/methods/domains-dns/get-hosts
+
 ```python
 def search_record(record_name,domain):
     print("Searching for {} on {}".format(record_name,domain))
