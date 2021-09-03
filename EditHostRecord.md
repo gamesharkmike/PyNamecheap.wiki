@@ -1,4 +1,7 @@
 [[home]]
+
+* https://www.namecheap.com/support/api/methods/domains-dns/get-hosts
+
 ```python
 change = ["change","chg","m","mod","modify"]
 change.extend([ "CHANGE", 'MOD'  ])
