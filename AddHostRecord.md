@@ -1,4 +1,7 @@
 [[home]]
+
+* https://www.namecheap.com/support/api/methods/domains-dns/get-hosts
+
 ```python
 def AddHostRecord():
     record_name = input("Record Name?> ")
