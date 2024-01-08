@@ -1,6 +1,7 @@
 [[Name Cheap API Key Boiler Plate Code]]`    `[[SortDomainsByExpiry]]`    `[[AddHostRecord]]`    `
 [[EditHostRecord]]`    `[[DeleteHostRecord]]`    `[[ListHostRecords]]`    `[[SearchRecords]]
 
+https://www.journaldev.com/23232/python-add-to-dictionary https://developers.google.com/edu/python/dict-files
 
 Namecheap API for Python
 ===========
